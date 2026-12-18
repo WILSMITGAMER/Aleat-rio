@@ -1,0 +1,9 @@
+COMO OBTER O APK (sem computador, so com o browser do telemovel/PC)
+
+1. Cria conta gratis em github.com e cria um repositorio novo (ex.: jogo-aleatorio).
+2. "Add file" > "Upload files": envia TODO o conteudo desta pasta
+   (incluindo a pasta escondida .github). Se o telemovel nao deixar enviar
+   pastas, usa a opcao "Desktop site" ou um PC/cibercafe.
+3. Vai ao separador "Actions": a compilacao arranca sozinha (3-5 min).
+4. Abre a execucao concluida, em "Artifacts" descarrega "JogoAleatorio-apk".
+5. Descomprime o zip, abre o .apk no telemovel e permite "instalar de fontes desconhecidas".
